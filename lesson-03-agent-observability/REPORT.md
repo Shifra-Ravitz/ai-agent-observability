@@ -25,7 +25,7 @@ https://cloud.langfuse.com/project/cmxusicv804stad0evxq76lar/traces/edd960c7e906
 שאילתת SQL אחת שכתבת, והתוצאה שלה:
 
 ```sql
-ELECT name, COUNT(*) AS calls, AVG(duration_ms) AS avg_duration_ms FROM steps WHERE kind = 'tool' GROUP BY name"
+SELECT name, COUNT(*) AS calls, AVG(duration_ms) AS avg_duration_ms FROM steps WHERE kind = 'tool' GROUP BY name"
 
 
 name                 calls  avg_duration_ms
